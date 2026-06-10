@@ -1,0 +1,106 @@
+/* Feature Showcase Section */
+.feature-showcase {
+  background: linear-gradient(135deg, var(--dark-lighter) 0%, var(--dark) 100%);
+  padding: 5rem 2rem;
+  max-width: 1400px;
+  margin: 0 auto;
+  border-radius: var(--radius-xl);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.feature-showcase h2 {
+  font-size: 3rem;
+  font-weight: 800;
+  text-align: center;
+  margin-bottom: 1rem;
+  color: var(--white);
+  letter-spacing: -0.5px;
+}
+
+.feature-showcase .section-subtitle {
+  text-align: center;
+  margin-bottom: 3.5rem;
+  color: var(--gray);
+  font-size: 1.25rem;
+}
+
+.features-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2rem;
+}
+
+.feature-item {
+  background: var(--dark-card);
+  padding: 2.5rem;
+  border-radius: var(--radius-xl);
+  text-align: center;
+  transition: all 0.3s ease;
+  box-shadow: var(--shadow-md);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+}
+
+.feature-item:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--shadow-xl), var(--shadow-glow);
+  border-color: rgba(0, 255, 170, 0.3);
+}
+
+.feature-number {
+  font-size: 3.5rem;
+  font-weight: 800;
+  background: var(--gradient-primary);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin-bottom: 1rem;
+}
+
+.feature-phone {
+  margin: 1.5rem 0;
+  height: 300px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.feature-phone img {
+  width: 100%;
+  height: auto;
+  border-radius: 20px;
+  box-shadow: var(--shadow-lg);
+}
+
+.feature-item h3 {
+  font-size: 1.3rem;
+  color: var(--white);
+  margin: 1.5rem 0 1rem;
+  font-weight: 700;
+}
+
+.feature-item p {
+  color: var(--gray-light);
+  line-height: 1.7;
+  font-size: 1rem;
+}
+
+@media (max-width: 1200px) {
+  .features-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .feature-showcase h2 {
+    font-size: 1.8rem;
+  }
+  
+  .features-container {
+    grid-template-columns: 1fr;
+  }
+  
+  .feature-number {
+    font-size: 2.5rem;
+  }
+}

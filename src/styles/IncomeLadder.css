@@ -1,0 +1,112 @@
+/* Income Ladder Section */
+.income-ladder {
+  background: linear-gradient(135deg, var(--dark-lighter) 0%, var(--dark) 100%);
+  padding: 5rem 2rem;
+  max-width: 1400px;
+  margin: 0 auto;
+  border-radius: var(--radius-xl);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.income-ladder h2 {
+  font-size: 3rem;
+  font-weight: 800;
+  text-align: center;
+  margin-bottom: 3.5rem;
+  color: var(--white);
+  letter-spacing: -0.5px;
+}
+
+.ladder-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+  margin-bottom: 3rem;
+}
+
+.ladder-stage {
+  background: var(--dark-card);
+  padding: 2.5rem;
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-md);
+  position: relative;
+  transition: all 0.3s ease;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+}
+
+.ladder-stage:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--shadow-xl), var(--shadow-glow);
+  border-color: rgba(0, 255, 170, 0.3);
+}
+
+.stage-label {
+  display: inline-block;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  background: var(--gradient-primary);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin-bottom: 1rem;
+  text-transform: uppercase;
+}
+
+.ladder-stage h3 {
+  font-size: 1.5rem;
+  color: var(--white);
+  margin-bottom: 1rem;
+  font-weight: 700;
+}
+
+.ladder-stage p {
+  color: var(--gray-light);
+  line-height: 1.7;
+  margin-bottom: 1.5rem;
+  font-size: 1rem;
+}
+
+.income-badge {
+  display: inline-block;
+  padding: 0.8rem 1.5rem;
+  background: var(--gradient-primary);
+  color: var(--dark);
+  border-radius: var(--radius-lg);
+  font-weight: 700;
+  font-size: 1.1rem;
+  box-shadow: var(--shadow-md), var(--shadow-glow);
+}
+
+.ladder-stats {
+  text-align: center;
+  padding: 2.5rem;
+  background: var(--dark-card);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-md);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+}
+
+.ladder-stats p {
+  font-size: 1.1rem;
+  color: var(--gray-light);
+  font-weight: 600;
+}
+
+@media (max-width: 1024px) {
+  .ladder-container {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .income-ladder h2 {
+    font-size: 1.8rem;
+  }
+  
+  .ladder-stage h3 {
+    font-size: 1.2rem;
+  }
+}

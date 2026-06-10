@@ -1,0 +1,109 @@
+/* CTA Section */
+.cta-section {
+  background: var(--gradient-primary);
+  color: var(--dark);
+  padding: 5rem 2rem;
+  text-align: center;
+  max-width: 1400px;
+  margin: 4rem auto;
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-xl), var(--shadow-glow);
+  position: relative;
+  overflow: hidden;
+}
+
+.cta-section::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(circle, rgba(255, 255, 255, 0.2) 0%, transparent 70%);
+  animation: pulse 8s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.1);
+  }
+}
+
+.cta-section h2 {
+  font-size: 3rem;
+  font-weight: 800;
+  margin-bottom: 1rem;
+  letter-spacing: -0.5px;
+  position: relative;
+  z-index: 1;
+}
+
+.cta-section > p:not(.cta-footer) {
+  font-size: 1.25rem;
+  margin-bottom: 2.5rem;
+  font-weight: 500;
+  opacity: 0.9;
+  position: relative;
+  z-index: 1;
+}
+
+.cta-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+  flex-wrap: wrap;
+  position: relative;
+  z-index: 1;
+}
+
+.cta-buttons .btn-primary {
+  background-color: var(--dark);
+  color: var(--primary);
+  font-weight: 700;
+  transition: all 0.3s ease;
+  box-shadow: var(--shadow-md);
+}
+
+.cta-buttons .btn-primary:hover {
+  background-color: var(--dark-lighter);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-lg), var(--shadow-glow);
+}
+
+.cta-footer {
+  font-size: 0.95rem;
+  opacity: 0.9;
+}
+
+.cta-footer a {
+  color: var(--dark);
+  text-decoration: underline;
+  font-weight: 700;
+  transition: opacity 0.3s;
+}
+
+.cta-footer a:hover {
+  opacity: 0.8;
+}
+
+@media (max-width: 768px) {
+  .cta-section {
+    margin: 2rem 1rem;
+  }
+  
+  .cta-section h2 {
+    font-size: 1.8rem;
+  }
+  
+  .cta-buttons {
+    flex-direction: column;
+  }
+  
+  .cta-buttons .btn-primary {
+    width: 100%;
+  }
+}
